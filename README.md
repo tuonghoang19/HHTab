@@ -1,6 +1,8 @@
 # Culao
 
-Culao thêm một "tai thỏ" ở cạnh trên màn hình Windows 11 (nhạc, việc cần làm, hẹn giờ, clipboard, thời tiết, quay màn hình) và làm icon trên taskbar nổi lên khi rê chuột. Trước đây app tên là HHTab.
+Culao thêm một "tai thỏ" ở cạnh trên màn hình Windows (nhạc, việc cần làm, hẹn giờ, clipboard, thời tiết, quay màn hình) và làm icon trên taskbar nổi lên khi rê chuột. Trước đây app tên là HHTab.
+
+Chạy trên Windows 11 và Windows 10. Trên Windows 10 không có hai mục "Làm trong suốt" taskbar và "Canh icon ra giữa".
 
 **[Tải Culao.zip](https://github.com/tuonghoang19/HHTab/releases/latest/download/Culao.zip)**
 

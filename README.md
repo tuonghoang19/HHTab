@@ -1,13 +1,13 @@
-# HHTab
+# Culao
 
-HHTab thêm một "tai thỏ" ở cạnh trên màn hình Windows 11 (nhạc, việc cần làm, hẹn giờ, clipboard, thời tiết, quay màn hình) và làm icon trên taskbar nổi lên khi rê chuột.
+Culao thêm một "tai thỏ" ở cạnh trên màn hình Windows 11 (nhạc, việc cần làm, hẹn giờ, clipboard, thời tiết, quay màn hình) và làm icon trên taskbar nổi lên khi rê chuột. Trước đây app tên là HHTab.
 
-**[Tải HHTab.zip](https://github.com/tuonghoang19/HHTab/releases/latest/download/HHTab.zip)**
+**[Tải Culao.zip](https://github.com/tuonghoang19/HHTab/releases/latest/download/Culao.zip)**
 
 ## Mở lần đầu
 
 1. Giải nén file vừa tải vào một chỗ cố định, ví dụ thư mục Documents.
-2. Mở `HHTab.exe`. Không cần cài đặt.
+2. Mở `Culao.exe`. Không cần cài đặt.
 3. Windows có thể hiện bảng "Windows protected your PC" vì app chưa có chứng thư số trả phí. Bấm **More info**, rồi **Run anyway**. Máy đang bật Smart App Control thì có thể chặn hẳn app.
 
 Hướng dẫn dùng và các phím tắt nằm trong file `Huong dan.txt` đi kèm.

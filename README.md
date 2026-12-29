@@ -3,9 +3,9 @@
 Culao thêm một "tai thỏ" ở cạnh trên màn hình Windows và làm đẹp taskbar. Trước đây app tên là HHTab.
 
 - **Tai thỏ:** nhạc, việc cần làm, hẹn giờ, clipboard, thời tiết, quay màn hình. Dân lập trình có thêm trang đổi mã (JSON, JWT, Base64, màu, giờ Unix), trang localhost để xem và dừng cổng đang chạy, và trang hạn mức AI.
-- **Taskbar:** icon nổi lên khi rê chuột, hạn mức Claude Code và Antigravity hiện ngay trên thanh, bong bóng quanh từng khu vực, hình wifi, âm lượng, pin kiểu mới, nền trong suốt. Mỗi thứ có công tắc riêng.
+- **Taskbar:** icon nổi lên khi rê chuột, hạn mức Claude Code và Antigravity hiện ngay trên thanh, bong bóng quanh từng khu vực, hình wifi, âm lượng, pin kiểu mới, nền trong suốt. Bảng cài đặt nhanh của Windows cũng đổi được thành trong suốt hoặc giống iPhone. Mỗi thứ có công tắc riêng.
 
-Chạy trên Windows 11 và Windows 10. Trên Windows 10 không có bong bóng, hình wifi, âm lượng, pin kiểu mới, mục tắt ngày giờ, nền trong suốt và canh icon ra giữa.
+Chạy trên Windows 11 và Windows 10. Trên Windows 10 không có bong bóng, hình wifi, âm lượng, pin kiểu mới, mục tắt ngày giờ, đổi dáng cài đặt nhanh, nền trong suốt và canh icon ra giữa.
 
 **[Tải Culao.zip](https://github.com/tuonghoang19/HHTab/releases/latest/download/Culao.zip)**
 

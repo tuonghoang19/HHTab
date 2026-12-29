@@ -1,8 +1,11 @@
 # Culao
 
-Culao thêm một "tai thỏ" ở cạnh trên màn hình Windows (nhạc, việc cần làm, hẹn giờ, clipboard, thời tiết, quay màn hình) và làm icon trên taskbar nổi lên khi rê chuột. Trước đây app tên là HHTab.
+Culao thêm một "tai thỏ" ở cạnh trên màn hình Windows và làm đẹp taskbar. Trước đây app tên là HHTab.
 
-Chạy trên Windows 11 và Windows 10. Trên Windows 10 không có hai mục "Làm trong suốt" taskbar và "Canh icon ra giữa".
+- **Tai thỏ:** nhạc, việc cần làm, hẹn giờ, clipboard, thời tiết, quay màn hình. Dân lập trình có thêm trang đổi mã (JSON, JWT, Base64, màu, giờ Unix), trang localhost để xem và dừng cổng đang chạy, và trang hạn mức AI.
+- **Taskbar:** icon nổi lên khi rê chuột, hạn mức Claude Code và Antigravity hiện ngay trên thanh, bong bóng quanh từng khu vực, hình wifi, âm lượng, pin kiểu mới, nền trong suốt. Mỗi thứ có công tắc riêng.
+
+Chạy trên Windows 11 và Windows 10. Trên Windows 10 không có bong bóng, hình wifi, âm lượng, pin kiểu mới, mục tắt ngày giờ, nền trong suốt và canh icon ra giữa.
 
 **[Tải Culao.zip](https://github.com/tuonghoang19/HHTab/releases/latest/download/Culao.zip)**
 
@@ -17,6 +20,10 @@ Hướng dẫn dùng và các phím tắt nằm trong file `Huong dan.txt` đi k
 ## Cập nhật
 
 Khi có bản mới, tai thỏ hiện nút **Cập nhật**. Bấm vào là app tự tải và mở lại, việc cần làm và cài đặt giữ nguyên. Muốn kiểm tra ngay thì vào Cài đặt, mục Chung.
+
+## Hạn mức AI lấy từ đâu
+
+Culao chạy ngầm chính Claude Code và Antigravity mà bạn đã cài và đăng nhập, bằng lệnh xem hạn mức có sẵn của chúng, rồi đọc kết quả in ra. Lệnh này không tốn hạn mức. Culao không đọc mật khẩu hay mã đăng nhập. Culao không thuộc Anthropic hay Google.
 
 ## App dùng mạng để làm gì
 

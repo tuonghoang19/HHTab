@@ -21,6 +21,10 @@ Hướng dẫn dùng và các phím tắt nằm trong file `Huong dan.txt` đi k
 
 Khi có bản mới, tai thỏ hiện nút **Cập nhật**. Bấm vào là app tự tải và mở lại, việc cần làm và cài đặt giữ nguyên. Muốn kiểm tra ngay thì vào Cài đặt, mục Chung.
 
+## Góp ý
+
+Thấy lỗi hay muốn thêm gì thì vào Cài đặt, mục Góp ý, chọn vài câu rồi bấm gửi. Không cần tài khoản.
+
 ## Hạn mức AI lấy từ đâu
 
 Culao chạy ngầm chính Claude Code và Antigravity mà bạn đã cài và đăng nhập, bằng lệnh xem hạn mức có sẵn của chúng, rồi đọc kết quả in ra. Lệnh này không tốn hạn mức. Culao không đọc mật khẩu hay mã đăng nhập. Culao không thuộc Anthropic hay Google.
@@ -31,3 +35,4 @@ Culao chạy ngầm chính Claude Code và Antigravity mà bạn đã cài và �
 - Thời tiết: gửi vị trí thành phố bạn chọn tới Open-Meteo.
 - Tỉ giá: lấy từ ExchangeRate-API.
 - Tìm bản mới: hỏi GitHub vài giờ một lần. Tắt được trong Cài đặt.
+- Góp ý: mở mục này thì app đọc câu hỏi từ một form Google. Khi bạn bấm gửi, câu trả lời, phiên bản Culao và phiên bản Windows được gửi về form đó.
